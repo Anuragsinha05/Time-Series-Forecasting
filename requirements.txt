@@ -1,0 +1,13 @@
+# Imported by the notebooks. Pinned versions are the ones shown in the saved
+# pip output of "pharmasales_daily (1).ipynb" (Python 3.11.7).
+numpy==1.24.3
+pandas
+matplotlib
+seaborn
+plotly
+scikit-learn==1.3.2
+tensorflow
+keras
+statsmodels
+pmdarima
+arm-mango==1.4.3  # imported as "mango"
